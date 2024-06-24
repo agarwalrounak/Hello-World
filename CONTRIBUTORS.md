@@ -49,6 +49,7 @@
 - [Cresencio Flores](https://github.com/CresencioF)
 - [Dallin Reeves](https://github.com/dallin91)
 - [dark-shadow7](https://github.com/dark-shadow7)
+- [DarkDevCY](https://github.com/DarkDevCY)
 - [Darren T](https://github.com/darrentrinh)
 - [DaveKoly](https://github.com/DaveKoly)
 - [Dede Saepulloh](https://github.com/dedesaepulloh)
