@@ -69,6 +69,7 @@
 - [Gianpierre Fernandez](https://github.com/G1anpierre)
 - [Hans](https://github.com/hungvu193)
 - [Harsh Tank](https://github.com/harshtank)
+- [Harshit Saini](https://github.com/harshit09saini)
 - [HRAnkit](https://github.com/hrankit)
 - [Homard](https://github.com/homard)
 - [Hritik Soni](https://github.com/iamhritik55)
@@ -192,3 +193,5 @@
 - [Will Gebbie](https://github.com/will-gebbie)
 
 <!-- Please follow ALPHABETICAL ORDER -->
+
+
