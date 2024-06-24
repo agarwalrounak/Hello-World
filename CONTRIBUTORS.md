@@ -52,6 +52,7 @@
 - [Darren T](https://github.com/darrentrinh)
 - [DaveKoly](https://github.com/DaveKoly)
 - [Dede Saepulloh](https://github.com/dedesaepulloh)
+- [Deepika Karanji](https://github.com/DeepikaKaranji)
 - [Deeksha Agrawal](https://github.com/agrawal-deeksha)
 - [drmyuu](https://github.com/drmyuu)
 - [chudau](https://github.com/chudau)
