@@ -114,6 +114,7 @@
 - [Nemanja Jeremic](https://github.com/nemanjajeremic)
 - [Ng Tingwei](https://github.com/tingwei99)
 - [Nicolas Saavedra](http://github.com/nikokubrick)
+- [Nikita_Alekseev](https://github.com/FFFFF154)
 - [nilesh](https://github.com/nileshsahitya9)
 - [NischalKanishk](https://github.com/NischalKanishk)
 - [Nishant Tilve](https://github.com/Antimatter98)
