@@ -137,6 +137,7 @@
 - [Ridhwik Kalgaonkar](https://github.com/ridh7)
 - [Riju Pramanik](https://github.com/pramanikriju)
 - [Ritik Gupta](https://github.com/ritik-gupta)
+- [Rohit Bisht](https://github.com/lieutenant_geek)
 - [Rory Coleman](https://github.com/RC61)
 - [Rosario Galioto](https://github.com/tirannosario)
 - [Rounak Agarwal](https://github.com/agarwalrounak)
