@@ -41,6 +41,7 @@
 - [Bhavesh Gupta](https://github.com/bhavesh-g)
 - [Bhavya Verma](https://github.com/verma-bhavya)
 - [Bittu Benny](https://github.com/bittubenny123)
+- [Cashley Thue](https://github.com/CashleyThue)
 - [CaffeinatedCod3r](https://github.com/CaffeinatedCod3r)
 - [Camilo Caquimbo](https://github.com/camilocaquimbo)
 - [Chandra Mouli](https://github.com/codechandra)
@@ -190,5 +191,4 @@
 - [Vlad Zaporozhskyi](https://github.com/thezapovlad)
 - [Walter Brahman](https://github.com/veugelenw)
 - [Will Gebbie](https://github.com/will-gebbie)
-
 <!-- Please follow ALPHABETICAL ORDER -->
