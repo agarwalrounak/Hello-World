@@ -69,6 +69,7 @@
 - [Gianpierre Fernandez](https://github.com/G1anpierre)
 - [Hans](https://github.com/hungvu193)
 - [Harsh Tank](https://github.com/harshtank)
+- [Hazael](https://github.com/hazelzimuto)
 - [HRAnkit](https://github.com/hrankit)
 - [Homard](https://github.com/homard)
 - [Hritik Soni](https://github.com/iamhritik55)
